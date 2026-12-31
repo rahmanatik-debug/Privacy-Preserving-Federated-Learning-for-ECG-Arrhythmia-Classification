@@ -1,0 +1,47 @@
+{
+  "FedAvg (IID)": {
+    "accuracy": 0.9995833333333334,
+    "precision_macro": 0.9988372093023254,
+    "precision_weighted": 0.9995857558139536,
+    "recall_macro": 0.9875,
+    "recall_weighted": 0.9995833333333334,
+    "f1_macro": 0.9929652967177655,
+    "f1_weighted": 0.9995772202890373,
+    "roc_auc_macro_ovr": 1.0,
+    "round": 20,
+    "avg_client_val_acc": 0.9993055555555556
+  },
+  "FedAvg (Non-IID)": {
+    "accuracy": 0.9620833333333333,
+    "precision_macro": 0.8294173763320769,
+    "precision_weighted": 0.9931122124497805,
+    "recall_macro": 0.889845826687932,
+    "recall_weighted": 0.9620833333333333,
+    "f1_macro": 0.7792230443322483,
+    "f1_weighted": 0.9689996162937325,
+    "roc_auc_macro_ovr": 0.9984646615056946,
+    "round": 20,
+    "avg_client_val_acc": 0.9971592898224557
+  },
+  "Centralized (upper bound)": {
+    "accuracy": 1.0,
+    "precision_macro": 1.0,
+    "precision_weighted": 1.0,
+    "recall_macro": 1.0,
+    "recall_weighted": 1.0,
+    "f1_macro": 1.0,
+    "f1_weighted": 1.0,
+    "roc_auc_macro_ovr": 1.0,
+    "round": 40
+  },
+  "Local-only (Non-IID, avg)": {
+    "accuracy": 0.9355794414480673,
+    "precision_macro": 0.715567639660108,
+    "precision_weighted": 0.9282040361234701,
+    "recall_macro": 0.6592355515162067,
+    "recall_weighted": 0.9355794414480673,
+    "f1_macro": 0.5764912340607604,
+    "f1_weighted": 0.9221379631327278,
+    "roc_auc_macro_ovr": 0.9171594977619648
+  }
+}
